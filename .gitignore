@@ -1,0 +1,42 @@
+# Allowlist: ignore everything, then re-include only what belongs in this public repo.
+# Parent directories must be un-ignored before their files can be tracked.
+# Unlike Kit / Slots, this repo tracks the shipped Paks/CustomPlayerPortrait.pak.
+
+*
+!*/
+
+# --- Root entrypoints / docs ---
+!.gitignore
+!QUARANTINE.md
+!README.md
+!mod.json
+!bake_portrait.bat
+
+# --- Shipped pak (tracked; do not apply Kit / Slots *.pak ignore) ---
+!Paks/
+!Paks/CustomPlayerPortrait.pak
+
+# --- Shipped resources ---
+!Resources/
+!Resources/Icon128.png
+!Resources/portrait.jpg
+
+# --- Tools (source, frozen exe, licenses, cooked template, pak template, stage script) ---
+!Tools/
+!Tools/**
+
+# --- dist: staged Nexus Main-file tree (tracked for quarantine parity with 1.4 ZIP) ---
+!dist/
+!dist/**
+
+# --- Hard deny (even under allowed trees) ---
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/.DS_Store
+**/Thumbs.db
+*.zip
+.env
+.env.*
+*.log
+Tools/_pyi_build/

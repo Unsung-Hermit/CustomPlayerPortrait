@@ -1,0 +1,16 @@
+{
+  "displayName": "Custom Player Portrait",
+  "version": "1.4",
+  "buildNumber": 5,
+  "description": "Put portrait.png in Resources, run bake_portrait.bat, restart the game.",
+  "author": "",
+  "authorURL": "",
+  "defaultLoadOrder": 0,
+  "gameVersion": "1.14.390",
+  "manifest": [
+    "/Game/UI/Textures/Pilots/Commander_Pilot.uasset"
+  ],
+  "steamPublishedFileId": 0,
+  "steamLastSubmittedBuildNumber": 0,
+  "steamModVisibility": "Private"
+}
